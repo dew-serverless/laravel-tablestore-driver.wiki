@@ -3,6 +3,9 @@ Tablestore, a serverless storage service with unlimited storage, the ability
 to query and retrieve items in milliseconds, and frees you from infrastructure
 maintenance.
 
+Before you begin, make sure you have PHP 8.0+ or higher installed on your
+system.
+
 ## Installation
 
 You can install the package into the application using Composer:
