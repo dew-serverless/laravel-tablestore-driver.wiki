@@ -38,3 +38,10 @@ return [
 And you're all set. The cache items will be stored to and queried from the
 Tablestore instance when you specify the store with
 `Cache::driver('tablestore')` or you may set it to the default one.
+
+### Session
+
+You may also want to store the sessions on Tablestore, where the session driver
+is another cache-driven session backend. You could specify `SESSION_DRIVER` to
+_"tablestore"_ and indicate which cache store should be used for the sessions
+by `SESSION_STORE`.
